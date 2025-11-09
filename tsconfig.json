@@ -1,0 +1,15 @@
+{
+    "compilerOptions": {
+      "target": "ES6",
+      "module": "commonjs",
+      "lib": ["ESNext", "DOM"],
+      "jsx": "react-jsx",
+      "strict": true,
+      "esModuleInterop": true,
+      "skipLibCheck": true,
+      "types": ["@figma/plugin-typings"],
+      "outDir": "dist"
+    },
+    "include": ["src", "src/types"]
+  }
+  
